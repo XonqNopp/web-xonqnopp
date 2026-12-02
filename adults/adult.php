@@ -28,6 +28,7 @@ $body .= instagramSources(
         "gege_en_vadrouille",
         "information.bienetre",
         "intimit_eve",
+        "visionentrepreneuriale",
     )
 );
 
@@ -81,6 +82,53 @@ $body .= "On ouvre grand la bouche et tire la langue le plus loin possible tout 
 $body .= "Id&eacute;aelement on le fait 3 fois de suite avec des pauses de 60s entre deux.\n";
 $body .= "Le matin est mieux car on est avant les tensions du jour, mais on peut aussi le faire le soir avant d'aller au lit.\n";
 $body .= "</p>\n";  // corehealthway
+
+$body .= "<p>Technique des 5s:\n";
+$body .= "Au moment o&ugrave; l'on pense &agrave; faire quelque chose de productif,\n";
+$body .= "fais un compte &agrave; rebours de 5s et bouge ton corps.\n";
+$body .= "Cela va interrompre la boucle d'h&eacute;sitation du cerveau avant que le doute ne s'installe.\n";
+$body .= "On peut utiliser cette technique pour sortir du lit, passer un appel important, commencer un entra&icirc;nement...\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>Technique de Feynman pour apprendre:\n";
+$body .= "Pour quelque chose que tu es en train d'apprendre,\n";
+$body .= "&eacute;cris une explication comme si tu l'enseignais &agrave; un enfant de 12 ans sans utiliser de jargon.\n";
+$body .= "L&agrave; o&ugrave; tu bloques se trouvent les lacunes &agrave; revoir.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>Matrice de Eisenhower pour prioriser:\n";
+$body .= "Pour savoir quelles sont les t&acirc;ches prioritaires,\n";
+$body .= "on peut dessiner une grille de 2x2.\n";
+$body .= "Les colonnes sont \"urgent\" et \"pas urgent\",\n";
+$body .= "les lignes sont \"important\" et \"pas important\".\n";
+$body .= "Apr&egrave;s avoir r&eacute;parti toutes les t&acirc;ches dans la grille,\n";
+$body .= "on &eacute;limine le non-urgent non-important,\n";
+$body .= "on d&eacute;l&egrave;gue l'urgent non-important,\n";
+$body .= "on planifie le non-urgent important,\n";
+$body .= "et on fait l'urgent important.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>La r&egrave;gle des 2min:\n";
+$body .= "quand une nouvelle t&acirc;che appara&icirc;t (r&eacute;pondre &agrave; un mail, remplir un document...),\n";
+$body .= "on se demande: \"est-ce que cela prend moins de 2min?\"\n";
+$body .= "Si oui, on le fait tout de suite plut&ocirc;t que de l'ajouter sur une to-do liste,\n";
+$body .= "cela &eacute;vite aux petites t&acirc;ches de s'accumuler dans un d&eacute;sordre mental.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "La technique pomodoro:\n";
+$body .= "pour travailler longtemps sur une t&acirc;che, on met un minuteur de 25min et on enl&egrave;ve les sources de distractions.\n";
+$body .= "Quand le minuteur sonne, on fait 5min de pause en bougeant son corps et en buvant.\n";
+$body .= "Apr&egrave;s 4 cycles, on fait une pause plus longue, au moins 20min, mais maximum 30min.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>R&eacute;cup&eacute;ration active:\n";
+$body .= "Apr&egrave;s avoir lu un chapitre ou particip&eacute; &agrave; une r&eacute;union,\n";
+$body .= "&eacute;cris tout ce dont tu te souviens, et revois ce que tu as laiss&eacute; de c&ocirc;t&eacute;.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>La r&egrave;gle du 1%:\n";
+// TODO IWASHERE 7
+$body .= "</p>\n";  // visionentrepreneuriale
 
 echo $body;
 ?>
