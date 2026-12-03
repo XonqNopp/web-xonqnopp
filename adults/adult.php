@@ -109,14 +109,14 @@ $body .= "et on fait l'urgent important.\n";
 $body .= "</p>\n";  // visionentrepreneuriale
 
 $body .= "<p>La r&egrave;gle des 2min:\n";
-$body .= "quand une nouvelle t&acirc;che appara&icirc;t (r&eacute;pondre &agrave; un mail, remplir un document...),\n";
+$body .= "Quand une nouvelle t&acirc;che appara&icirc;t (r&eacute;pondre &agrave; un mail, remplir un document...),\n";
 $body .= "on se demande: \"est-ce que cela prend moins de 2min?\"\n";
 $body .= "Si oui, on le fait tout de suite plut&ocirc;t que de l'ajouter sur une to-do liste,\n";
 $body .= "cela &eacute;vite aux petites t&acirc;ches de s'accumuler dans un d&eacute;sordre mental.\n";
 $body .= "</p>\n";  // visionentrepreneuriale
 
 $body .= "La technique pomodoro:\n";
-$body .= "pour travailler longtemps sur une t&acirc;che, on met un minuteur de 25min et on enl&egrave;ve les sources de distractions.\n";
+$body .= "Pour travailler longtemps sur une t&acirc;che, on met un minuteur de 25min et on enl&egrave;ve les sources de distractions.\n";
 $body .= "Quand le minuteur sonne, on fait 5min de pause en bougeant son corps et en buvant.\n";
 $body .= "Apr&egrave;s 4 cycles, on fait une pause plus longue, au moins 20min, mais maximum 30min.\n";
 $body .= "</p>\n";  // visionentrepreneuriale
@@ -127,7 +127,42 @@ $body .= "&eacute;cris tout ce dont tu te souviens, et revois ce que tu as laiss
 $body .= "</p>\n";  // visionentrepreneuriale
 
 $body .= "<p>La r&egrave;gle du 1%:\n";
-// TODO IWASHERE 7
+$body .= "Choisis une habitude ou une compt&eacute;tence et am&eacute;liore-toi d'une quantit&eacute; minime chaque jour\n";
+$body .= "(lis une page de plus, fais un pas de plus, envoie un message de contact de plus).\n";
+$body .= "L'effet compos&eacute; rend cela exponentiel sur le long terme.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>Analyse pre-mortem:\n";
+$body .= "Avant de d&eacute;marrer un projet, faire une r&eacute;union et demander:\n";
+$body .= "imaginez que 6 mois se sont &eacute;coul&eacute;s et que &ccedil;a a compl&egrave;tement &eacute;chou&eacute; - pourquoi?\n";
+$body .= "Faire une liste de toutes les raisons possibles et les integrer dans le plan avant que les probl&egrave;mes ne surviennent.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>Empilement d'habitudes:\n";
+$body .= "Identifie une habitude stable et colle-lui la nouvelle habitude que tu souhaites juste apr&egrave;s.\n";
+$body .= "Par exemple: apr&egrave;s avoir servi mon caf&eacute;, je vais &eacute;crire mes 3 priorit&eacute;s du jour.\n";
+$body .= "L'habitude existante devient le d&eacute;clencheur.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>2 lites:\n";
+$body .= "&eacute;cris tes 5 principaux objectifs/t&acirc;ches pour une pr&eacute;iode donn&eacute;e sur une liste.\n";
+$body .= "Fais une 2e liste avec toutes les autres choses que tu aimerais avancer.\n";
+$body .= "Fais bien attention d'&eacute;viter de faire les choses de la 2e liste tant que la premi&egrave;re liste n'est pas termin&eacute;e.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>Journal de r&eacute;flexion:\n";
+$body .= "Chaque soir, prend 10min pour &eacute;crire 3 choses:\n";
+$body .= "</p><div><ul>\n";
+$body .= "<li>ce qui s'est bien pass&eacute; aujourd'hui</li>\n";
+$body .= "<li>ce qui ne s'est pas bien pass&eacute;</li>\n";
+$body .= "<li>un changement pr&eacute;cis pour demain</li>\n";
+$body .= "</ul></div><p>\n";
+$body .= "Reste concis, ce n'est pas un journal intime mais un cycle de r&eacute;troaction.\n";
+$body .= "</p>\n";  // visionentrepreneuriale
+
+$body .= "<p>R&eacute;p&eacute;tition espac&eacute;e:\n";
+$body .= "Apr&egrave;s avoir appris quelque chose de nouveau, r&eacute;vise apr&egrave;s 1 jour,\n";
+$body .= "puis 3 jours, puis 7 jours, puis 14 jours.\n";
 $body .= "</p>\n";  // visionentrepreneuriale
 
 echo $body;
