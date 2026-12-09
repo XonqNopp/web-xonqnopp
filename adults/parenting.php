@@ -27,6 +27,7 @@ $body .= instagramSources(
         "___maison.aurora___",
         "cynthiaarscott",
         "dralexbeyondbehavior",
+        "eclore.aufeminin",
         "elodiedasilva",
         "etunjour_cavamieux",
         "goldmindsapp",
@@ -671,6 +672,19 @@ $body .= "Il faut se toujours &ecirc;tre attentif envers les soir&eacute;es pyja
 $body .= "L'adolescence est un passage difficile, il faut supporter l'enfant du mieux que l'on peut.\n";
 $body .= "L'ado a besoin d'un cadre clair, strict et aimant de la part de leurs parents sur le sujet des nudes et des images pornographiques.\n";
 $body .= "</p>\n";  // nurturedfirst
+
+$body .= "<p>Petite explication pour les filles de la pubert&eacute; des gar&ccedil;ons.\n";
+$body .= "Vers 10 ans, ils commencent &agrave; grandir, &agrave; avoir plus de poils.\n";
+$body .= "Les testicules grossissent, et ils peuvent avoir des changements d'humeur comme les filles.\n";
+$body .= "Le p&eacute;nis change aussi, et ils peuvent avoir des &eacute;rections sans le d&eacute;cider.\n";
+$body .= "C'est tout &agrave; fait normal, mais &ccedil;a rel&egrave;ve de l'intimit&eacute;.\n";
+$body .= "Comme pour les filles, il y a des limites &agrave; respecter:\n";
+$body .= "on ne montre pas ses parties intimes aux autres, et personne ne doit demander &agrave; toucher ou voir les miennes.\n";
+$body .= "La voix des gar&ccedil;ons change aussi et elle peut d&eacute;railler ou changer brusquement.\n";
+$body .= "Si &ccedil;a arrive &agrave; un gar&ccedil;on autour de toi, ne te moque pas, il ne le contr&ocirc;le pas.\n";
+$body .= "Ils vont aussi avoir de l'acn&eacute;, transpirer davantage, et leur odeur corporelle peut changer; ils vont devoir apprendre et s'adapter.\n";
+$body .= "On peut toujours en discuter, tu peux venir me poser des questions, il n'y a pas de questions b&ecirc;tes.\n";
+$body .= "</p>\n";  // eclore.aufeminin
 
 
 

@@ -26,6 +26,7 @@ $body .= instagramSources(
     array(
         "chatgptricks",
         "forgoodcode",
+        "visionentrepreneuriale",
     )
 );
 
@@ -63,6 +64,8 @@ $body .= instagramSources(
 //
     $body .= $page->bodyBuilder->titleAnchor("Websites");
 
+// TODO sort URL alphabetically
+// TODO remove dead links
 $websites = array(
     // forgoodcode
     "http://flightradar24.com" => "follow live air traffic",
@@ -75,6 +78,16 @@ $websites = array(
     "http://justdeleteme.xyz" => "listing websites with a rating how hard it is to delete your data",
     "http://futureme.org" => "write an email and choose when it gets delivered",
     "http://remove.bg" => "remove background from any picture",
+    // visionentrepreneuriale
+    "http://file.pizza" => "send large files peer-to-peer",
+    "http://gethuman.com" => "find human phone number for any company, bypassing bot answer machines",
+    "http://suncalc.org" => "sunrise, sunset, sun path for any location",
+    "http://namechk.com" => "availability of a username across all big platforms",
+    "http://myfridgefood.com" => "give the content of your fridge and get a recipe for them",
+    "http://coveryourtracks.eff.org" => "see what websites can know about you",
+    "http://tineye.com" => "upload a picture and see where it can be found",
+    "http://tools.pdf24.org" => "free complete PDF toolkit",
+    "http://isthereanydeal.com" => "check real-time best offers before buying",
 );
 
 
