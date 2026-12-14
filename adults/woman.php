@@ -28,6 +28,7 @@ $body .= instagramSources(
         "nillan.naturopathie",
         "osteofeminin",
         "tracysgift_by_robin",
+        "wholisticbyanna",
     )
 );
 
@@ -141,6 +142,24 @@ $body .= "l'&eacute;lasticit&eacute; am&eacute;lior&eacute;e.\n";
 $body .= "</dd>\n";  // tracysgift_by_robin
 
 $body .= "</dl></div>\n";
+
+$body .= "<p>Certains sympt&ocirc;mes durent depuis si longtemps qu'on s'y habitue et on pense qu'ils font partie du quotidien.\n";
+$body .= "Un sympt&ocirc;me isol&eacute; ne permet jamais de d&eacute;terminer sa cause.\n";
+$body .= "Mais lorsqu'ils deviennent fr&eacute;quents ou s'accumulent, il faut comprendre ce qui les entretient pour pouvoir les r&eacute;soudre.\n";
+$body .= "Voici une liste de sympt&ocirc;mes avec leurs causes probables:</p>\n";
+$body .= "<div><ul>\n";
+$body .= "<li>Se r&eacute;veiller &agrave; 3h pour aller aux toilettes: d&eacute;s&eacute;quilibre du glucose</li>\n";
+$body .= "<li>Les moustiques m'adorent: besoin en vitamine B</li>\n";
+$body .= "<li>Vertiges en se levant: insuffisance surr&eacute;nalienne</li>\n";
+$body .= "<li>Talons fendill&eacute;s: congestion de la v&eacute;sicule biliaire</li>\n";
+$body .= "<li>Gaz et selles irr&eacute;guli&egrave;res: SIBO</li>\n";  // TODO WTH???
+$body .= "<li>Br&ucirc;lures d'estomac, reflux: H. pilori</li>\n";  // TODO WTH???
+$body .= "<li>Perte du tiers externe des sourcils: hypothyro&iuml;die</li>\n";
+$body .= "<li>Envies de sucres: prolif&eacute;ration de levures/candida</li>\n";
+$body .= "<li>Cauchemars: congestion du foie</li>\n";
+$body .= "<li>Mauvaise haleine: prolif&eacute;ration bactérienne intestinale</li>\n";
+$body .= "<li>Coups de Soleil faciles: besoin en om&eacute;ga-3</li>\n";
+$body .= "</ul></div>\n";  // wholisticbyanna
 
 echo $body;
 ?>

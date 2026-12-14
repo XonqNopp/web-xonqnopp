@@ -687,6 +687,18 @@ $body .= "On peut toujours en discuter, tu peux venir me poser des questions, il
 $body .= "</p>\n";  // eclore.aufeminin
 
 
+$body .= "<p>Trucs pour que les devoirs soient plus motivants:</p>\n";
+$body .= "<div><ul>\n";
+$body .= "<li>Cacher les r&eacute;ponses dans la pi&egrave;ce, puis poser les questions et laisser l'enfant aller chercher les r&eacute;ponses.</li>\n";
+$body .= "<li>R&eacute;pondre &agrave; un calcul par un nombre de sauts, ou par un vrai/faux en courant toucher les murs de la pi&egrave;ce.</li>\n";
+$body .= "<li>L'enfant doit r&eacute;pondre avec un dessin quelle que soit la branche.</li>\n";
+$body .= "<li>Faire les op&eacute;rations math&eacute;matiques avec des Lego.</li>\n";
+$body .= "<li>Le d&eacute; d&eacute;cide de comment r&eacute;pondre: 1 assis, 2 debout, 3 en chuchotant...</li>\n";
+$body .= "<li>Quiz parent-enfant: le premier qui trouve la r&eacute;ponse tape sur la table pour r&eacute;pondre.</li>\n";
+$body .= "<li>L'enfant devient le prof: il explique au parent la le&ccedil;on, donnent les exercices et les corrigent.</li>\n";
+$body .= "</ul></div>\n";  // ___maison.aurora___
+
+
 
 
 
