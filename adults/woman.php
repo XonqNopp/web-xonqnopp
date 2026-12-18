@@ -139,6 +139,7 @@ $body .= "Les femmes qui ont arr&ecirc;t&eacute; de porter un soutien-gorge ont 
 $body .= "Le soutien-gorge a aussi un effet n&eacute;gatif sur la circulation du sang.\n";
 $body .= "Les femmes qui ont arr&ecirc;t&eacute; d'en porter ont vu leur niveau de collag&egrave;ne augment&eacute; et\n";
 $body .= "l'&eacute;lasticit&eacute; am&eacute;lior&eacute;e.\n";
+$body .= "(Bien s&ucirc;r, certaines activit&eacute;s peuvent n&eacute;cessiter un soutien-gorge de sport, mais il est possible de le porter uniquement pendant l'activit&eacute;.)\n";
 $body .= "</dd>\n";  // tracysgift_by_robin
 
 $body .= "</dl></div>\n";
